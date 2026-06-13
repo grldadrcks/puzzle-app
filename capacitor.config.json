@@ -1,0 +1,6 @@
+{
+  "appId": "com.puzzleapp.app",
+  "appName": "Puzzle Games",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
